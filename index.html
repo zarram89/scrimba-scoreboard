@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+    <div class="section section-home">
+        <h3 class="title">HOME</h3>
+        <div class="score-box">
+            <p class="count" id="home-score">0</p>
+        </div>
+        <div class="button-wrapper">
+            <button class="button" onclick="addScore('home', 1)">+1</button>
+            <button class="button" onclick="addScore('home', 2)">+2</button>
+            <button class="button" onclick="addScore('home', 3)">+3</button>
+        </div>
+    </div>
+    
+    <div class="section section-guest">
+        <h3 class="title">GUEST</h3>
+        <div class="score-box">
+            <p class="count" id="guest-score">0</p>
+        </div>
+        <div class="button-wrapper">
+            <button class="button" onclick="addScore('guest', 1)">+1</button>
+            <button class="button" onclick="addScore('guest', 2)">+2</button>
+            <button class="button" onclick="addScore('guest', 3)">+3</button>
+        </div>
+        </div>
+    </div>
+    <div class="reset-container">
+        <button id="reset-btn" onclick="resetGame()">NEW GAME</button>
+    </div>
+    <script src="index.js"></script>
+    </body>
+</html>

@@ -1,0 +1,56 @@
+body {
+    background-color: #1B244A; /* Темно-синий фон как на фото */
+    color: #EEEEEE;
+    font-family: 'Verdana', sans-serif;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.score-box {
+    background-color: #080001;
+    width: 150px;
+    height: 120px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.count {
+    font-family: 'Cutive Mono', monospace;
+    font-size: 90px;
+    color: #F94F6D; 
+    margin: 0;
+}
+
+.highlight {
+    box-shadow: 0 0 20px #F94F6D;
+    border: 2px solid #F94F6D;
+}
+
+.button {
+    background: none;
+    border: 2px solid #9AABD8;
+    color: #9AABD8;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 2px;
+}
+
+#reset-btn {
+    margin-top: 40px;
+    padding: 10px 25px;
+    background-color: #9AABD8;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
